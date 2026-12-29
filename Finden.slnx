@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Finden.Core/Finden.Core.csproj" />
+  <Project Path="Finden.Indexer\Finden.Indexer.csproj" />
+  <Project Path="Finden.Infrastructure/Finden.Infrastructure.csproj" />
+  <Project Path="Finden.Presentation\Finden.Presentation.csproj" />
+</Solution>
